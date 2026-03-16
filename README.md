@@ -1,6 +1,7 @@
 # flutter_project
 
 A new Flutter project.
+<img width="426" height="789" alt="image" src="https://github.com/user-attachments/assets/f7dad0d6-9327-4e22-91f0-d781c06246eb" />
 
 ## Getting Started
 
